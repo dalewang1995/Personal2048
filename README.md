@@ -1,19 +1,18 @@
 # Personal2048
+
+A personal take on 2048, for web and mobile. Plain HTML, CSS, and JavaScript — no build step.
+
+[**Play the demo**](https://dalewang1995.github.io/Personal2048/) · Swipe on mobile or use `↑ ↓ ← →` on desktop.
+
+![Personal2048 demo](demo.png)
+
 私人定制版2048（移动端 + web）
 2048的web+移动端实现
 
 简介：曾经2048是比较火的，玩法比较简单，比较有趣，记得当时小伙伴们都各自比拼，看谁的数字比较大，慢慢的也找到了这个游戏的秘诀，哈哈，如今接触了web开发，就想着能不能用web技术实现这个小游戏，js控制游戏逻辑，css实现游戏效果，游戏虽小，但是实现起来也是不那么容易的，深切感受到了游戏最深层的东西-算法，最终实现了它，试玩地址
-[点这里(づ￣3￣)づ╭❤～](http://www.coderw.cn/2048/) 源码：[Github](https://github.com/dalewang1995/Personal2048)
+[点这里(づ￣3￣)づ╭❤～](https://dalewang1995.github.io/Personal2048/) 源码：[Github](https://github.com/dalewang1995/Personal2048)
 
-<font size=4>实现效果</font>
-
-![演示gif图](http://coderw.cn/images/2048.gif)
-
-
-
-
-<font size=4>核心知识点</font>
-
+## 核心知识点
 
 `main2048.js` : 
 
@@ -74,8 +73,3 @@
 ```
 
 每次挪动，或者是新生成数字，都会执行此函数，判断方格是否有空位，是否能发生移动，进而判断游戏是否结束。
-    
-    
-    
-    
-    
